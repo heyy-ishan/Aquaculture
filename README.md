@@ -57,8 +57,3 @@ Traditional aquaculture feeding methods rely on fixed schedules and manual obser
 - Reduced feed waste through adaptive dispensation tuned to fish size and behavior.
 - Improved water quality stability via continuous monitoring and feedback.
 - Delivered a scalable, data-driven solution supporting sustainable aquaculture practices.
-
-
-**Ishan Gupta**
-- Email: guptaishan114@gmail.com
-- LinkedIn: [linkedin.com/in/ishan-gupta](https://linkedin.com/in/ishan-gupta)
