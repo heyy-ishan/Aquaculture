@@ -1,0 +1,5 @@
+
+train: fish_detect/train/images
+val: fish_detect/valid/images
+nc: 1
+names: ['fish']
